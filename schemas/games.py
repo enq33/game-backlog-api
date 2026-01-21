@@ -17,3 +17,7 @@ class SGameAdd(SGameBase):
 class SGame(SGameBase):
     id: int
     model_config = ConfigDict(from_attributes=True)
+
+
+class SGameRate(BaseModel):
+    rating: int = Field(ge=1, le=10)
